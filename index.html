@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторная работа № 6. Безопасная доска комментариев</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Безопасная доска комментариев</h1>
+
+  <!-- Область сообщений об ошибках или успехе -->
+  <p id="message" class="message"></p>
+
+  <!-- Форма добавления комментария -->
+  <form id="comment-form" class="comment-form">
+    <div class="form-group">
+      <label for="name-input">Имя (2–30 символов):</label>
+      <input type="text" id="name-input" class="form-input" placeholder="Введите ваше имя" required>
+    </div>
+    <div class="form-group">
+      <label for="comment-input">Комментарий (1–200 символов):</label>
+      <textarea id="comment-input" class="form-input" rows="4" placeholder="Введите ваш комментарий" required></textarea>
+    </div>
+    <button type="submit" id="add-btn">Добавить</button>
+  </form>
+
+  <!-- Область списка комментариев -->
+  <div class="comments-area">
+    <h2>Комментарии (<span id="comments-counter">0</span>)</h2>
+    <div id="comments-list"></div>
+    <p id="empty-placeholder" class="placeholder">Комментариев пока нет.</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
